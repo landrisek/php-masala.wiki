@@ -1,0 +1,1 @@
+See [example](https://github.com/landrisek/php-masala/blob/master/examples/MyComponent.php)
